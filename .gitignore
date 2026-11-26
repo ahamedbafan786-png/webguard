@@ -1,0 +1,5 @@
+.vercel/
+__pycache__/
+.venv/
+*.pyc
+report*.json
