@@ -1,5 +1,7 @@
 # Case Study: Designing WebGuard — A Bounded, SSRF-Hardened Web Security Scanner
 
+> 📄 **Formatted PDF Version:** [WebGuard_Case_Study.pdf](WebGuard_Case_Study.pdf) · **Live Deployment:** https://webguard-eight.vercel.app
+
 ## 1. Executive Summary
 
 **WebGuard** is a lightweight, read-only web application security configuration scanner built with zero external runtime dependencies in its core engine (`scanner.py`) and a Flask WSGI wrapper (`vercel_app.py`) for serverless hosting on Vercel.

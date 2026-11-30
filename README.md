@@ -2,7 +2,7 @@
 
 WebGuard is a bounded, read-only web configuration and security header scanner with a zero-dependency Python standard-library core (`scanner.py`), a localhost dashboard (`app.py`), and a Flask WSGI entrypoint (`vercel_app.py`) for Vercel.
 
-> 📖 **Architecture & Security Write-up:** See [CASE_STUDY.md](CASE_STUDY.md) for the full design rationale, SSRF defense-in-depth breakdown, code-review hardening notes, and engineering tradeoffs.
+> 📖 **Architecture & Security Write-up:** See [CASE_STUDY.md](CASE_STUDY.md) (or download the formatted PDF: [WebGuard_Case_Study.pdf](WebGuard_Case_Study.pdf)) for the full design rationale, SSRF defense-in-depth breakdown, code-review hardening notes, and engineering tradeoffs.
 
 ## Vercel deployment
 
